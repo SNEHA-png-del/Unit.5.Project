@@ -1,5 +1,5 @@
 # Student Record and Academic Management System – Academic Performance Analytics Dashboard
-Sanjivani University | Sneha Pawar
+Sanjivani University |2126UMLF1127 Sneha Pawar
 
 Extends the student record system with NumPy calculations, Pandas cleaning and EDA, Matplotlib/Seaborn charts, and a dashboard summary report.
 
